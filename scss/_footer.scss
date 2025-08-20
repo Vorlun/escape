@@ -1,0 +1,138 @@
+.footer {
+  width: 100%;
+  background: url("../assets/footer.png") no-repeat center/cover;
+  height: 378px;
+  position: relative;
+
+  &-option {
+    height: 89px;
+    background: #232f3899;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+  }
+
+
+  &-wrapper{
+    padding: 3px 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    margin: 31px 0;
+  }
+  &-lists{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+  &-list{
+    color: #FFFFFF99;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    line-height: 26px;
+    font-size: 11px;
+    font-weight: 400;
+  }
+
+
+
+
+
+
+
+  &-header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column; 
+    text-align: center;
+    height: 100%;
+
+    .post {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin-bottom: 20px;
+
+      span {
+        font-size: 25px;
+        font-weight: 400;
+        color: #EFEFEF; 
+        margin-bottom: 10px;
+        letter-spacing: 0;
+        line-height: 30px;
+      }
+
+    }
+
+    .form {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      input {
+        width: 375px;
+        height: 50px;
+        border-radius: 3px 0 0 3px;
+        padding: 18px 35px;
+
+        &::placeholder {
+          color: #817F83;
+          font-size: 12px;
+        }
+      }
+
+      button {
+        height: 50px;
+        padding: 18px 44px;
+        font-size: 12px;
+        border-radius: 0 3px 3px 0;
+        background: #FFFFFF47;
+        color: #F8F8F8;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+      margin-bottom: 150px;
+    }
+  }
+}
+
+@media (max-width: 950px) {
+  .footer {
+    &-header {
+      .post span {
+        font-size: 18px;
+        line-height: 24px;
+      }
+
+      .form {
+        input {
+          width: 200px;
+          height: 35px;
+          padding: 10px 15px;
+          font-size: 12px;
+
+          &::placeholder {
+            font-size: 11px;
+          }
+        }
+
+        button {
+          width: 50px;
+          height: 35px;
+          padding: 0;
+          font-size: 12px;
+        }
+      }
+    }
+    &-option{
+        height: 80px;
+       
+    }
+    &-lists {
+      display: none; 
+    }
+  }
+}

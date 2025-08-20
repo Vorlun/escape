@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>escape</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oxygen:wght@300;400;700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Oxygen:wght@300;400;700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/main.min.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container">
+        <nav class="navbar">
+          <h1 class="logo">Escape.</h1>
+          <i class="fa-solid fa-bars bars"></i>
+          <div class="navbar__options">
+            <button class="navbar__item">Home</button>
+            <button class="navbar__item">Categories</button>
+            <button class="navbar__item">About</button>
+            <button class="navbar__item">Contact</button>
+          </div>
+        </nav>
+      </div>
+      <div class="hero">
+        <div class="hero-card">
+          <h3 class="hero__title">Let's do it together.</h3>
+          <p class="hero__text">
+            We travel the world in search of stories. Come along for the ride.
+          </p>
+          <button class="hero__btn">View Latest Posts</button>
+        </div>
+      </div>
+    </header>
+    <main class="main">
+      <section class="categories">
+        <div class="category-flex">
+          <button><a href="#">Nature</a></button>
+          <button><a href="#">Photography</a></button>
+          <button><a href="#">Relaxation</a></button>
+          <button><a href="#">Vacation</a></button>
+          <button><a href="#">Travel</a></button>
+          <button><a href="#">Adventure</a></button>
+        </div>
+      </section>
+      <section class="features">
+        <div class="container">
+          <div class="feature">
+            <div class="post">
+              <h3 class="title">Featured Posts</h3>
+              <div class="rect"></div>
+            </div>
+            <div class="feature-wrapper">
+              <div class="feature-card">
+                <img src="./assets/IMAGE (1).png" alt="" />
+                <!-- <div class="feature-decs">
+                    <h5 class="feature-card__title">The Road Ahead</h5>
+                    <p class="feature-card__desc">The road ahead might be paved - it might not be.</p>
+                    <div class="feature-card__info">
+                        <img src="./assets/IMAGE (3).png" alt="">
+                        <p>Mat Vogels</p>
+                        <p>September 25, 2015</p>
+                    </div> 
+                </div> -->
+              </div>
+              <div class="feature-card">
+                <img src="./assets/IMAGE (2).png" alt="" />
+                <div class="feature-decs"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="recents">
+        <div class="container">
+          <div class="recent">
+            <div class="post">
+              <h3 class="title">Most Recent</h3>
+              <div class="rect"></div>
+            </div>
+            <div class="recent-grid">
+              <div class="recent-card">
+                <img src="./assets/recent1.png" alt="" />
+                <div class="recent-header">
+                  <h5 class="recent__title">Still Standing Tall</h5>
+                  <p class="recent__decs">
+                    Life begins at the end of your comfort zone.
+                  </p>
+                </div>
+                <div class="recent-foot"></div>
+              </div>
+              <div class="recent-card">
+                <img src="./assets/recent2.png" alt="" />
+                <div class="recent-header">
+                  <h5 class="recent__title">Sunny Side Up</h5>
+                  <p class="recent__decs">
+                    No place is ever as bad as they tell you it’s going to be.
+                  </p>
+                </div>
+                <div class="recent-foot"></div>
+              </div>
+              <div class="recent-card">
+                <img src="./assets/recent3.png" alt="" />
+                <div class="recent-header">
+                  <h5 class="recent__title">SWater Falls</h5>
+                  <p class="recent__decs">
+                    We travel not to escape life, but for life not to escape us.
+                  </p>
+                </div>
+                <div class="recent-foot"></div>
+              </div>
+              <div class="recent-card">
+                <img src="./assets/recent4.png" alt="" />
+                <div class="recent-header">
+                  <h5 class="recent__title">Through the Mist</h5>
+                  <p class="recent__decs">
+                    Travel makes you see what a tiny place you occupy in the world.
+                  </p>
+                </div>
+                <div class="recent-foot"></div>
+              </div>
+              <div class="recent-card">
+                <img src="./assets/recent5.png" alt="" />
+                <div class="recent-header">
+                  <h5 class="recent__title">Awaken Early</h5>
+                  <p class="recent__decs">
+                    Not all those who wander are lost.
+                  </p>
+                </div>
+                <div class="recent-foot"></div>
+              </div>
+              <div class="recent-card">
+                <img src="./assets/recent6.png" alt="" />
+                <div class="recent-header">
+                  <h5 class="recent__title">Try it Always</h5>
+                  <p class="recent__decs">
+                    The world is a book, and those who do not travel read only one page.
+                  </p>
+                </div>
+                <div class="recent-foot"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="footer-header">
+        <div class="container">
+          <div class="post">
+            <span>Stay in Touch</span>
+            <div class="rect"></div>
+          </div>
+          <div class="form">
+            <input type="text" placeholder="Enter your email address" />
+            <button>Submit</button>
+          </div>
+        </div>
+      </div>
+      <div class="container"></div>
+      <div class="footer-option">
+        <div class="container">
+          <div class="footer-wrapper">
+            <h1 class="logo">Escape.</h1>
+            <ul class="footer-lists">
+              <li class="footer-list">Home</li>
+              <li class="footer-list">Categories</li>
+              <li class="footer-list">About</li>
+              <li class="footer-list">Contact</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

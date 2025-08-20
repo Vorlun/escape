@@ -1,0 +1,30 @@
+.categories {
+  width: 100%;
+  display: grid;
+  place-items: center;
+  background: white;
+}
+
+.category-flex {
+  width: 960px;
+  margin: 10px 0;
+  display: flex;
+  justify-content: space-around;
+
+  button{
+    width: 139px;
+    height: 46px;
+    background: none;
+    a{
+        font-family: "Lora",serif;
+        font-size: 14px;
+        color: #768088;
+    }
+  }
+}
+
+@media (max-width:950px) {
+    .categories{
+        display: none;
+    }
+}
